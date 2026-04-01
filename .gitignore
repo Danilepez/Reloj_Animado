@@ -1,0 +1,58 @@
+# Unity-specific files and folders
+/Library/
+/Temp/
+/Logs/
+/obj/
+/UserSettings/
+/MemoryCaptures/
+
+# Cached files
+*.cacheAsset
+*.cache
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.csproj
+*.sln.DotSettings
+*.sln.DotSettings.user
+
+# Built application files
+*.apk
+*.aab
+*.unitypackage
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# OS-specific
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+*.csproj.user
+*.vcxproj.user
+*.vcproj.user
+*.vspscc
+*.vssscc
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
